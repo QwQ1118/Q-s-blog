@@ -295,3 +295,8 @@ nav.breadcrumbs {
 .paginav {
   display: none !important;
 }
+
+/* 强制显示主题切换按钮 */
+#theme-toggle {
+  display: flex !important;
+}

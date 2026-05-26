@@ -4,14 +4,18 @@ date: 2026-05-04
 summary: "Dedicated to me, who successfully built a personal blog(80%) at 5 a.m."
 ---
 
-<div style="text-align:center; margin-top:32px;">
+<div style="text-align:center; margin-top:32px; margin-bottom:28px;">
   <a href="/en/" style="display:inline-block;margin:0 4px;color:#a09080;text-decoration:none;font-size:16px;">Home</a>
   <a href="/en/blog/" style="display:inline-block;margin:0 4px;color:#a09080;text-decoration:none;font-size:16px;">>>Blog</a>
   <a href="/en/thinking/" style="display:inline-block;margin:0 4px;color:#a09080;text-decoration:none;font-size:16px;">>>Thinking</a>
   <a href="/en/posts/thinking/free-will/" style="display:inline-block;margin:0 4px;color:#a09080;text-decoration:none;font-size:16px;">>>Free Will</a>
 </div>
 
-<p style="text-align:center; font-size:1.2rem; font-weight:bold; margin-bottom:2rem;">Dedicated to me, who successfully built a personal blog(80%) at 5 a.m.</p>
+<p style="text-align:center; font-size:1.7rem; font-weight:bold; margin-bottom:0.5rem;">To my 80% blog, built in the wee hours. </p>
+
+<div style="text-align:center; margin-bottom:1.5rem; font-size:0.9rem; color:var(--secondary);">
+  2026-05-04 · 2 min · 430 words · christy wu &nbsp;|&nbsp; Translations: <a href="/zh-cn/posts/我思故我在/自由意志/第一篇文章/" style="color:var(--primary); text-decoration:none;">中文CN</a>
+</div>
 
 In fact, for a long time, I have been a particularly floating person, I often can't "settle", sometimes I even feel that I am standing on some kind of edge, maybe life, maybe life, and I will also think about what I use to keep me.
 
