@@ -10,7 +10,7 @@ class Me:
     def __init__(self):
         self.name = "Christy Wu"
         self.birthday = "2001.01.18"
-        self.MBTI = "INTJ-T"
+        self.MBTI = "IMNB"
         self.hometown = "Kunming,Yunnan,CN"
         self.location = "everwhere"
         self.school = "the cruel contrmporary society"

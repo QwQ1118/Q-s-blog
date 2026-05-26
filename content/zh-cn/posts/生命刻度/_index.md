@@ -5,6 +5,43 @@ searchHidden: true
 ---
 
 <style>
+/* 密码框样式 */
+.lock-container {
+  text-align: center;
+  margin: 3rem auto;
+  max-width: 400px;
+}
+.lock-container input {
+  padding: 10px 16px;
+  font-size: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--entry);
+  color: var(--primary);
+  width: 100%;
+  margin-bottom: 12px;
+  outline: none;
+}
+.lock-container button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--background);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.lock-container button:hover {
+  opacity: 0.8;
+}
+.lock-error {
+  color: #d94535;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  display: none;
+}
+
 /* 时间线整体容器 */
 .timeline {
   position: relative;
@@ -79,8 +116,20 @@ searchHidden: true
 <h1 style="margin-top:0;margin-bottom:20px;font-size:2rem;">生命刻度</h1>
 
 <p class="timeline-intro">
-  "记录生命中重要的moments。"
+  "我的一生。"
 </p>
+
+<!-- 密码锁屏区域 -->
+<div id="lock-screen" class="lock-container">
+  <p style="color: var(--secondary); margin-bottom: 12px;">🔒 交出密码</p>
+  <input type="password" id="password-input" placeholder="输入密码" onkeydown="if(event.key==='Enter')checkPassword()">
+  <button onclick="checkPassword()" style="padding:10px 24px; font-size:1rem; border:1px solid var(--primary); border-radius:8px; background: transparent; color: var(--primary); cursor: pointer; transition: all 0.2s;">验证</button>
+  <div class="lock-error" id="lock-error">错咯~</div>
+  <p style="color: var(--secondary); font-size: 0.5rem; margin-top: 12px;">提示：密码为哈哈哈</p>
+</div>
+
+<!-- 真实内容（默认隐藏） -->
+<div id="protected-content" style="display: none;">
 
 <div class="timeline">
   <div class="timeline-item">
@@ -107,6 +156,10 @@ searchHidden: true
   <div class="timeline-item">
     <div class="timeline-year">2021</div>
     <div class="timeline-content">因为换宿舍陷入抑郁，开始接触哲学、天文学</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-year">2020.12</div>
+    <div class="timeline-content">开始炒股</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2019.09</div>
@@ -157,3 +210,17 @@ searchHidden: true
     <div class="timeline-content">世界上多了一个我</div>
   </div>
 </div>
+
+</div>
+
+<script>
+function checkPassword() {
+  const input = document.getElementById('password-input').value;
+  if (input === '2333') {
+    document.getElementById('lock-screen').style.display = 'none';
+    document.getElementById('protected-content').style.display = 'block';
+  } else {
+    document.getElementById('lock-error').style.display = 'block';
+  }
+}
+</script>

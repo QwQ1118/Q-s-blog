@@ -36,4 +36,8 @@ searchHidden: true
     <span class="card-icon">📚</span>
     <span class="card-title">Reading</span>
   </a>
+   <a class="card" href="/zh-cn/investment">
+    <span class="card-icon">📈</span>
+    <span class="card-title">Investment Genius</span>
+  </a>
 </div>

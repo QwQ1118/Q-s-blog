@@ -37,5 +37,9 @@ searchHidden: true
   <span class="card-icon">📚</span>
   <span class="card-title">避难所</span>
   </a>
+  <a class="card" href="/zh-cn/investment">
+  <span class="card-icon">📈</span>
+  <span class="card-title">小巴菲特</span>
+  </a>
   <!-- 以后其他分类卡片就加在这里 -->
 </div>

@@ -64,6 +64,18 @@
     <loc>http://localhost:1313/en/posts/thinking/free-will/my-first-posts/</loc>
     <lastmod>2026-05-04T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/en/investment/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/investment/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/investment/"
+                />
+  </url><url>
     <loc>http://localhost:1313/en/about/</loc>
     <xhtml:link
                 rel="alternate"

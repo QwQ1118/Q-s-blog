@@ -1,9 +1,48 @@
 ---
 title: "Timeline"
 layout: "page"
+searchHidden: true
 ---
 
 <style>
+/* 密码框样式 */
+.lock-container {
+  text-align: center;
+  margin: 3rem auto;
+  max-width: 400px;
+}
+.lock-container input {
+  padding: 10px 16px;
+  font-size: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--entry);
+  color: var(--primary);
+  width: 100%;
+  margin-bottom: 12px;
+  outline: none;
+}
+.lock-container button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--background);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.lock-container button:hover {
+  background: var(--primary);
+  color: var(--background);
+}
+.lock-error {
+  color: #d94535;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  display: none;
+}
+
 /* 时间线整体容器 */
 .timeline {
   position: relative;
@@ -60,7 +99,7 @@ layout: "page"
 /* 介绍文字样式 */
 .timeline-intro {
   font-size: 1rem;
-  color: #999;
+  color: #999 ;
   margin-bottom: 2rem;
   line-height: 1.7;
 }
@@ -74,26 +113,38 @@ layout: "page"
 </style>
 
 <a href="/en/" style="display:inline-block;margin-bottom:4px;color:var(--secondary);text-decoration:none;font-size:16px;">Home</a>
-<a href="/en/blog/" style="display:inline-block;margin-bottom:4px;color:var(--secondary);text-decoration:none;font-size:16px;">>> 🏠Blog</a>
+<a href="/en/blog/" style="display:inline-block;margin-bottom:4px;color:var(--secondary);text-decoration:none;font-size:16px;">>>🏠Blog</a>
 <h1 style="margin-top:0;margin-bottom:20px;font-size:2rem;">Timeline</h1>
 
 <p class="timeline-intro">
- Record important moments in life.
+  "My life."
 </p>
+
+<!-- Password lock screen -->
+<div id="lock-screen" class="lock-container">
+  <p style="color: var(--secondary); margin-bottom: 12px;">🔒 Enter password to view this page</p>
+  <input type="password" id="password-input" placeholder="Password" onkeydown="if(event.key==='Enter')checkPassword()">
+  <button onclick="checkPassword()" style="padding:10px 24px; font-size:1rem; border:1px solid var(--primary); border-radius:8px; background: transparent; color: var(--primary); cursor: pointer; transition: all 0.2s;">Verify</button>
+  <div class="lock-error" id="lock-error">Wrong</div>
+   <p style="color: var(--secondary); font-size: 0.5rem; margin-top: 12px;">Hint: Password is hahaha</p>
+</div>
+
+<!-- Protected content (hidden by default) -->
+<div id="protected-content" style="display: none;">
 
 <div class="timeline">
   <div class="timeline-item">
     <div class="timeline-year">2025.09.14</div>
-    <div class="timeline-content">Got my first cat in life: Wu Mo</div>
-    <div class="timeline-note">Alias: Little Gloves, Male, Birthday: 2026.07.15, Cow Cat, a white spot on the nose, a black spot on the belly, with white gloves</div>
+    <div class="timeline-content">Adopted my first cat: Wu Mo</div>
+    <div class="timeline-note">Nickname: Little Gloves, male, born 2026.07.15, cow cat with a white spot on nose, a black spot on belly, and white mitts</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2025.09</div>
-    <div class="timeline-content">Resigned and returned to Kunming</div>
+    <div class="timeline-content">Quit job, returned to Kunming</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2024.04</div>
-    <div class="timeline-content">Joined Shaanxi Toutiao, started working, and began learning to code from then on</div>
+    <div class="timeline-content">Joined Shaanxi Toutiao, started working and began learning to code</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2023.07</div>
@@ -105,11 +156,15 @@ layout: "page"
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2021</div>
-    <div class="timeline-content">Fell into depression due to changing dormitories and began to get into philosophy</div>
+    <div class="timeline-content">Fell into depression after changing dormitories; began exploring philosophy and astronomy</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-year">2020.12</div>
+    <div class="timeline-content">Started trading stocks</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2019.09</div>
-    <div class="timeline-content">Entered Jinqiao College, Kunming University of Science and Technology, becoming a university student</div>
+    <div class="timeline-content">Entered Kunming University of Science and Technology Jinqiao College, became a university student</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2018.04</div>
@@ -121,38 +176,52 @@ layout: "page"
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2016.09</div>
-    <div class="timeline-content">Entered the Affiliated High School of Yunnan Normal University, becoming a high school student</div>
+    <div class="timeline-content">Entered Shifan Affiliated Middle School, became a high school student</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2014</div>
-    <div class="timeline-content">Got my first iPhone in life, and started to get into Chinese metaphysics and European/American pop culture</div>
+    <div class="timeline-content">Got my first iPhone; started exploring Chinese metaphysics and Western pop culture</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2013.09</div>
-    <div class="timeline-content">Entered Kunming No. 8 Middle School Foreign Language School, becoming a middle school student</div>
+    <div class="timeline-content">Entered Kunming No.8 Foreign Language School, became a middle school student</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2011</div>
-    <div class="timeline-content">Began studying Western metaphysics due to an interest in astrology</div>
+    <div class="timeline-content">Became interested in astrology and began studying Western metaphysics</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2009</div>
-    <div class="timeline-content">In the same year, grandfather passed away from a heart attack, and uncle passed away from a cerebral hemorrhage</div>
+    <div class="timeline-content">Grandfather passed away from heart attack, and younger uncle passed away from cerebral hemorrhage in the same year</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2008</div>
-    <div class="timeline-content">Got the first computer at home, and started to get into TVB and the Korean Wave</div>
+    <div class="timeline-content">Got the first computer at home; started watching TVB dramas and Korean pop culture</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2007.09</div>
-    <div class="timeline-content">Entered Chuncheng Primary School, becoming a primary school student</div>
+    <div class="timeline-content">Entered Chuncheng Primary School, became a primary school student</div>
   </div>
-   <div class="timeline-item">
+  <div class="timeline-item">
     <div class="timeline-year">2003.09</div>
-    <div class="timeline-content">Due to my parents being busy making a living, I entered kindergarten early</div>
+    <div class="timeline-content">Because my parents were busy making a living, I entered kindergarten early</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-year">2001.01.18</div>
-    <div class="timeline-content">One more "me" appeared in the world</div>
+    <div class="timeline-content">One more of me appeared in the world</div>
   </div>
 </div>
+
+</div>
+
+<script>
+function checkPassword() {
+  const input = document.getElementById('password-input').value;
+  if (input === '2333') {
+    document.getElementById('lock-screen').style.display = 'none';
+    document.getElementById('protected-content').style.display = 'block';
+  } else {
+    document.getElementById('lock-error').style.display = 'block';
+  }
+}
+</script>
